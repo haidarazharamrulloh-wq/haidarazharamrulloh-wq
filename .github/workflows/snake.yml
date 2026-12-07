@@ -1,4 +1,4 @@
-name: Generate Arcade Contribution Graph
+name: Generate RDR2 Rattlesnake Graph
 
 on:
   schedule:
@@ -17,11 +17,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate Arcade SVG
-        uses: abozanona/pacman-contribution-graph@main
+      - name: Generate RDR2 Rattlesnake SVG
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: "pacman"
+          outputs: |
+            dist/rdr2-snake-dark.svg?color_snake=#DC2626&color_dots=#1c1917,#7f1d1d,#b91c1c,#d97706,#fbbf24
+            dist/rdr2-snake-light.svg?color_snake=#991B1B&color_dots=#f5f5f4,#fecaca,#f87171,#f59e0b,#b45309
 
       - name: Push SVG to output branch
         uses: crazy-max/ghaction-github-pages@v4
