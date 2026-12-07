@@ -32,7 +32,16 @@
 ![Flutter](https://img.shields.io/badge/Flutter-B45309?style=for-the-badge&logo=flutter&logoColor=white)
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-991B1B?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-B45309?style=for-the-badge&logo=### Frontier Contribution Trail
+![TensorFlow](https://img.shields.io/badge/TensorFlow-B45309?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1C1917?style=for-the-badge&logo=scikitlearn&logoColor=F59E0B)
+![FastAPI](https://img.shields.io/badge/FastAPI-991B1B?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-B45309?style=for-the-badge&logo=streamlit&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-1C1917?style=for-the-badge&logo=qgis&logoColor=F59E0B)
+![Git](https://img.shields.io/badge/Git-991B1B?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### Frontier Contribution Trail
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haidarazharamrulloh-wq/haidarazharamrulloh-wq/output/bomberman-contribution-graph-dark.svg" />
