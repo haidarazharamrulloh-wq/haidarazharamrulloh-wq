@@ -1,13 +1,14 @@
 <!-- 1. ATAS: Cinematic RDR2 Header + Crimson Typing SVG -->
 <div align="center">
-  <img width="480" height="270" alt="Red Dead Redemption Rdr2 GIF by Rockstar Games" src="https://github.com/user-attachments/assets/6d90a787-cad9-4f7b-b040-252c90fb7dbe" />
-
+  <img src="https://github.com/user-attachments/assets/6d90a787-cad9-4f7b-b040-252c90fb7dbe" alt="Red Dead Redemption 2 Banner" width="100%" />
+  <br /><br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=DC2626&center=true&vCenter=true&width=700&lines=Howdy!+I'm+Haidar+Azhar+%F0%9F%A4%A0;AI+Engineer+%26+Data+Science+Specialist;Machine+Learning+%26+Software+Developer" alt="Typing SVG" />
+</div>
 
 ---
 
 <!-- 2. TENGAH: About Me & Kontak di Kiri + Pixel Art Cowboy di Kanan -->
-<img width="480" height="480" alt="Desert Cowboys GIF by Adventure Communist" src="https://github.com/user-attachments/assets/5734d970-687f-47ae-85c9-f23dd3818aed" />
-
+<img align="right" width="265" src="https://github.com/user-attachments/assets/5734d970-687f-47ae-85c9-f23dd3818aed" alt="Desert Cowboys" />
 
 ### About Me
 - 🔭 Focused on building intelligent solutions in **Artificial Intelligence, Data Science, and Software Engineering**.
@@ -54,7 +55,10 @@
 
 ---
 
-<!-- 5. STATISTIK RDR2 OUTLAW PALETTE + CAMPFIRE FOOTER -->
+<!-- 5. STATISTIK RDR2 OUTLAW PALETTE + NIGHT HORSE FOOTER -->
 ### GitHub Statistics
 <div align="center">
- <img width="480" height="204" alt="Night Horse GIF by Atrium" src="https://github.com/user-attachments/assets/7eb89499-a3a3-4eb3-bc0d-c230f1431554" />
+  <img src="https://streak-stats.demolab.com/?user=haidarazharamrulloh-wq&background=120B0A&border=991B1B&stroke=D97706&ring=DC2626&fire=F59E0B&currStreakNum=FEF2F2&sideNums=FEF2F2&currStreakLabel=F59E0B&sideLabels=D97706&dates=A8A29E" alt="GitHub Streak" />
+  <br /><br />
+  <img src="https://github.com/user-attachments/assets/7eb89499-a3a3-4eb3-bc0d-c230f1431554" alt="Night Horse Footer" width="100%" />
+</div>
