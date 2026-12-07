@@ -7,7 +7,21 @@
 - 🛠️ Experienced in developing ML-based recommendation systems, spatial data analysis (GIS), and interactive web applications (*Streamlit & FastAPI*).
 - 🌱 Currently exploring *Deep Learning* architectures, workflow automation, and cross-platform app development.
 
+### Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/USERNAME-LINKEDIN-KAMU)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL-KAMU@gmail.com)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/USERNAME-KAGGLE-KAMU)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/USERNAME-HF-KAMU)
+
 ---
+
+### Featured Projects
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **AI Nutrition & Diet Recommender** | Personalized nutrition recommendation system powered by Content-Based Filtering and LLM integration. | `Python` `FastAPI` `Scikit-Learn` | [Repo](https://github.com/haidarazharamrulloh-wq/NAMA-REPO) |
+| **E-Commerce Analytics Dashboard** | End-to-end exploratory data analysis and interactive business intelligence web dashboard. | `Python` `Pandas` `Streamlit` | [Repo](https://github.com/haidarazharamrulloh-wq/NAMA-REPO) |
+| **Urban Humanities & Text Hub** | Interactive web platform for structured text exploration and digital humanities workflows. | `Python` `Streamlit` `NLP` | [Repo](https://github.com/haidarazharamrulloh-wq/NAMA-REPO) |
+| **Spatial Asset Mapping (GIS)** | Geographic data processing and community asset layout visualization. | `QGIS` `Spatial Data` | [Repo](https://github.com/haidarazharamrulloh-wq/NAMA-REPO) |
 
 ### Tech Stack & Tools
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
