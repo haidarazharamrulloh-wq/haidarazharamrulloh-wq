@@ -38,6 +38,5 @@
 
 ### Statistik GitHub
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=haidarazharamrulloh-wq&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haidarazharamrulloh-wq&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=haidarazharamrulloh-wq&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
