@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="./assets/snow-banner.svg" alt="Animated Snow Banner" width="100%" />
-</div>
+<img width="480" height="320" alt="Video Game Fighting GIF by Demon Slayer The Hinokami Chronicles 2" src="https://github.com/user-attachments/assets/6db873b4-6bcc-4738-8d30-b59ebbb529b9" />
 
 ### About Me
 - 🔭 Focused on building intelligent solutions in **Artificial Intelligence, Data Science, and Software Engineering**.
