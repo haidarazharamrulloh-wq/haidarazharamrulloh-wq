@@ -1,8 +1,8 @@
-name: Generate RDR2 Rattlesnake Graph
+name: Generate RDR2 Arcade Graph
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -15,15 +15,17 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
-      - name: Generate RDR2 Rattlesnake SVG
-        uses: Platane/snk/svg-only@v3
+      - name: Generate Bomberman Contribution Graph
+        uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/rdr2-snake-dark.svg?color_snake=#DC2626&color_dots=#1c1917,#7f1d1d,#b91c1c,#d97706,#fbbf24
-            dist/rdr2-snake-light.svg?color_snake=#991B1B&color_dots=#f5f5f4,#fecaca,#f87171,#f59e0b,#b45309
+          games: "bomberman"
+
+      - name: Apply RDR2 Crimson & Gold Palette
+        run: |
+          sed -i -E 's/#0e4429/#7f1d1d/gi; s/#006d32/#b91c1c/gi; s/#26a641/#d97706/gi; s/#39d353/#fbbf24/gi' dist/*.svg
 
       - name: Push SVG to output branch
         uses: crazy-max/ghaction-github-pages@v4
