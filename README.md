@@ -1,8 +1,6 @@
-<!-- 1. ATAS: Cinematic RDR2 Header + Crimson Typing SVG -->
+<!-- 1. ATAS: Pixel Art RDR2 Sunset Banner + Nama Terintegrasi -->
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/6d90a787-cad9-4f7b-b040-252c90fb7dbe" alt="Red Dead Redemption 2 Banner" width="100%" />
-  <br /><br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=DC2626&center=true&vCenter=true&width=700&lines=Howdy!+I'm+Haidar+Azhar+%F0%9F%A4%A0;AI+Engineer+%26+Data+Science+Specialist;Machine+Learning+%26+Software+Developer" alt="Typing SVG" />
+  <img src="./assets/rdr2-banner.svg" alt="Haidar Azhar - RDR2 Pixel Banner" width="100%" />
 </div>
 
 ---
@@ -43,13 +41,13 @@
 
 ---
 
-<!-- 4. MINI GAME PIXEL ARCADE -->
-### Contribution Arcade
+<!-- 4. MINI GAME: DESERT RATTLESNAKE (PALET RDR2) -->
+### Frontier Contribution Trail
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haidarazharamrulloh-wq/haidarazharamrulloh-wq/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haidarazharamrulloh-wq/haidarazharamrulloh-wq/output/pacman-contribution-graph.svg" />
-    <img alt="pacman-contribution-graph" src="https://raw.githubusercontent.com/haidarazharamrulloh-wq/haidarazharamrulloh-wq/output/pacman-contribution-graph.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haidarazharamrulloh-wq/haidarazharamrulloh-wq/output/rdr2-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haidarazharamrulloh-wq/haidarazharamrulloh-wq/output/rdr2-snake-light.svg" />
+    <img alt="rdr2-rattlesnake" src="https://raw.githubusercontent.com/haidarazharamrulloh-wq/haidarazharamrulloh-wq/output/rdr2-snake-dark.svg" />
   </picture>
 </div>
 
