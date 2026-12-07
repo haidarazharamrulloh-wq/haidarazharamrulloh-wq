@@ -13,7 +13,7 @@
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/USERNAME-KAGGLE-KAMU)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/USERNAME-HF-KAMU)
 
---
+---
 
 ### Featured Projects
 | Project | Description | Tech Stack | Link |
