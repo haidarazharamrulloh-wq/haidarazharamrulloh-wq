@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Haidar+Azhar+%F0%9F%91%8B;AI+Engineer+%26+Data+Science+Specialist;Machine+Learning+%26+Software+Developer" alt="Typing SVG" />
+  <img src="./assets/snow-banner.svg" alt="Animated Snow Banner" width="100%" />
 </div>
 
 ### About Me
